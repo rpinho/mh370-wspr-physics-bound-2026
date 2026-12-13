@@ -8,6 +8,14 @@ authors:
     orcid: "https://orcid.org/0009-0006-2744-2599"
 date-released: "2026-12-13"
 version: "1.0.0"
+doi: "10.5281/zenodo.25162380"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25162380"
+    description: "Zenodo version 1.0.0 archive"
+  - type: doi
+    value: "10.5281/zenodo.25162379"
+    description: "Zenodo concept DOI (all versions)"
 repository-code: "https://github.com/rpinho/mh370-wspr-physics-bound-2026"
 license:
   - MIT

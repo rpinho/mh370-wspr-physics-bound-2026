@@ -11,7 +11,7 @@
 - **Title:** First-Principles Electromagnetic, Coherent WSPR-2 Baseband, and Empirical Quiet-Ionosphere Bounds on Commercial Aircraft Detectability in Long-Range HF WSPR Links
 - **Author:** Ricardo Pinho (ORCID: `0009-0006-2744-2599`)
 - **Repository:** `https://github.com/rpinho/mh370-wspr-physics-bound-2026`
-- **Zenodo DOI:** *(pending minting)*
+- **Zenodo DOI:** `10.5281/zenodo.25162380` (`https://doi.org/10.5281/zenodo.25162380`; concept DOI `10.5281/zenodo.25162379`)
 - **Release Date (UTC):** `2026-12-13`
 - **License:** MIT (code) / CC-BY-4.0 (documentation & data)
 - **Verification Status:** Internal blind `CLEAN_ROOM` referee **R2 `VERDICT: ACCEPT`** (`REFEREE_R2.md`, resolving all `REFEREE_R1.md` items); **not externally peer-reviewed**.

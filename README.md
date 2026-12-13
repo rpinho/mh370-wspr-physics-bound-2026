@@ -2,7 +2,7 @@
 
 **First-Principles Electromagnetic, Coherent WSPR-2 Baseband, and Empirical Quiet-Ionosphere Bounds on Commercial Aircraft Detectability in Long-Range HF WSPR Links**
 
-<!-- ZENODO_BADGE_PLACEHOLDER -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25162380.svg)](https://doi.org/10.5281/zenodo.25162380)
 
 ## Summary
 
@@ -76,6 +76,16 @@ This work evaluates general HF electromagnetic scattering physics and uses only 
 **Author:** Ricardo Pinho (ORCID: [0009-0006-2744-2599](https://orcid.org/0009-0006-2744-2599))
 
 Directed by Ricardo Pinho; analysis and independent blind CLEAN_ROOM refereeing performed by AI agents; numbers reproduced bit-for-bit from a fresh clone. Not externally peer-reviewed.
+
+---
+
+## Citation
+
+If you use this software, derivations, or empirical baseline, please cite:
+
+> Pinho, R. (2026). *First-Principles Electromagnetic, Coherent WSPR-2 Baseband, and Empirical Quiet-Ionosphere Bounds on Commercial Aircraft Detectability in Long-Range HF WSPR Links* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25162380
+
+See [`CITATION.cff`](CITATION.cff) for machine-readable citation metadata.
 
 ---
 
