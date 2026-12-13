@@ -1,0 +1,172 @@
+{
+  "babinet_and_resonance": {
+    "7MHz": {
+      "lambda_m": 42.593,
+      "wingspan_over_lambda": 1.43,
+      "sigma_halfwave_dipole_m2": 1560.2,
+      "sigma_fs_500m2_m2": 1731.7,
+      "sigma_fs_800m2_m2": 4433.2,
+      "delta_snr_resonant_dipole_2000km_db": 0.00018434404223030088,
+      "delta_snr_fs500_2000km_db": 0.0001942163261922357
+    },
+    "10MHz": {
+      "lambda_m": 29.569,
+      "wingspan_over_lambda": 2.06,
+      "sigma_halfwave_dipole_m2": 751.9,
+      "sigma_fs_500m2_m2": 3593.1,
+      "sigma_fs_800m2_m2": 9198.4,
+      "delta_snr_resonant_dipole_2000km_db": 0.00012797776694650575,
+      "delta_snr_fs500_2000km_db": 0.00027975611206200246
+    },
+    "14MHz": {
+      "lambda_m": 21.269,
+      "wingspan_over_lambda": 2.86,
+      "sigma_halfwave_dipole_m2": 389.0,
+      "sigma_fs_500m2_m2": 6945.1,
+      "sigma_fs_800m2_m2": 17779.3,
+      "delta_snr_resonant_dipole_2000km_db": 9.205219140027817e-05,
+      "delta_snr_fs500_2000km_db": 0.00038893600458214943
+    }
+  },
+  "coherent_dilution_vs_parallel_flight": {
+    "near_terminal_45km": {
+      "v_perp_250mps": {
+        "r_f1_m": 967.8,
+        "t_f1_s": 7.74,
+        "rho_peak": 0.0005338605421236903,
+        "max_instantaneous_db": 0.0046358164213438765,
+        "coherent_dilution": 0.03454349509490749,
+        "observed_delta_snr_db": 0.0001448109040254053
+      },
+      "v_perp_50mps": {
+        "r_f1_m": 967.8,
+        "t_f1_s": 38.71,
+        "rho_peak": 0.0005338605421236903,
+        "max_instantaneous_db": 0.0046358164213438765,
+        "coherent_dilution": 0.17034505166968247,
+        "observed_delta_snr_db": 0.0004361782388500046
+      },
+      "v_perp_5mps": {
+        "r_f1_m": 967.8,
+        "t_f1_s": 387.11,
+        "rho_peak": 0.0005338605421236903,
+        "max_instantaneous_db": 0.0046358164213438765,
+        "coherent_dilution": 0.9970809975312316,
+        "observed_delta_snr_db": 0.00027441034610120596
+      },
+      "v_perp_0mps": {
+        "r_f1_m": 967.8,
+        "t_f1_s": Infinity,
+        "rho_peak": 0.0005338605421236903,
+        "max_instantaneous_db": 0.0046358164213438765,
+        "coherent_dilution": 0.9999999999999999,
+        "observed_delta_snr_db": 0.002408926881376061
+      }
+    },
+    "midlink_1050km": {
+      "v_perp_250mps": {
+        "r_f1_m": 3341.6,
+        "t_f1_s": 26.73,
+        "rho_peak": 4.477891485976259e-05,
+        "max_instantaneous_db": 0.00038893600458214943,
+        "coherent_dilution": 0.12505569521280058,
+        "observed_delta_snr_db": 6.882896890658685e-06
+      },
+      "v_perp_50mps": {
+        "r_f1_m": 3341.6,
+        "t_f1_s": 133.66,
+        "rho_peak": 4.477891485976259e-05,
+        "max_instantaneous_db": 0.00038893600458214943,
+        "coherent_dilution": 0.8092961209958318,
+        "observed_delta_snr_db": 0.00021374351265279756
+      },
+      "v_perp_5mps": {
+        "r_f1_m": 3341.6,
+        "t_f1_s": 1336.62,
+        "rho_peak": 4.477891485976259e-05,
+        "max_instantaneous_db": 0.00038893600458214943,
+        "coherent_dilution": 0.9999794422246946,
+        "observed_delta_snr_db": 8.930296963427509e-05
+      },
+      "v_perp_0mps": {
+        "r_f1_m": 3341.6,
+        "t_f1_s": Infinity,
+        "rho_peak": 4.477891485976259e-05,
+        "max_instantaneous_db": 0.00038893600458214943,
+        "coherent_dilution": 1.0,
+        "observed_delta_snr_db": 0.0002103084233873176
+      }
+    }
+  },
+  "deep_rayleigh_fade_coincidence": {
+    "rho_1e-05": {
+      "p_delta_ge_1db_unconditional": 0.0,
+      "p_delta_ge_1db_given_decoded_0db_link": 0.0,
+      "max_delta_db_given_decoded_0db_link": 0.0042484111237432
+    },
+    "rho_1e-04": {
+      "p_delta_ge_1db_unconditional": 0.0,
+      "p_delta_ge_1db_given_decoded_0db_link": 0.0,
+      "max_delta_db_given_decoded_0db_link": 0.042551853775442613
+    },
+    "rho_1e-03": {
+      "p_delta_ge_1db_unconditional": 5e-05,
+      "p_delta_ge_1db_given_decoded_0db_link": 0.0,
+      "max_delta_db_given_decoded_0db_link": 0.43233694798872374
+    },
+    "rho_1e-02": {
+      "p_delta_ge_1db_unconditional": 0.003795,
+      "p_delta_ge_1db_given_decoded_0db_link": 0.002755,
+      "max_delta_db_given_decoded_0db_link": 4.853563590953312
+    }
+  },
+  "required_rcs_for_1db": {
+    "1000km": {
+      "sigma_required_midlink_1db_m2": 16447368276.073736,
+      "ratio_to_1000m2_b777_midlink": 16447368.276073737,
+      "sigma_required_near_terminal_1db_m2": 80813755.30707087,
+      "ratio_to_1000m2_b777_near_terminal": 80813.75530707087
+    },
+    "2000km": {
+      "sigma_required_midlink_1db_m2": 53085261684.3785,
+      "ratio_to_1000m2_b777_midlink": 53085261.684378505,
+      "sigma_required_near_terminal_1db_m2": 412266458.32401717,
+      "ratio_to_1000m2_b777_near_terminal": 412266.4583240172
+    },
+    "4000km": {
+      "sigma_required_midlink_1db_m2": 212341046737.514,
+      "ratio_to_1000m2_b777_midlink": 212341046.73751402,
+      "sigma_required_near_terminal_1db_m2": 421827780.60949826,
+      "ratio_to_1000m2_b777_near_terminal": 421827.78060949827
+    },
+    "7000km": {
+      "sigma_required_midlink_1db_m2": 636169235895.4775,
+      "ratio_to_1000m2_b777_midlink": 636169235.8954775,
+      "sigma_required_near_terminal_1db_m2": 735321214.9056481,
+      "ratio_to_1000m2_b777_near_terminal": 735321.2149056481
+    },
+    "10000km": {
+      "sigma_required_midlink_1db_m2": 1287833886273.8135,
+      "ratio_to_1000m2_b777_midlink": 1287833886.2738135,
+      "sigma_required_near_terminal_1db_m2": 986482498.5545455,
+      "ratio_to_1000m2_b777_near_terminal": 986482.4985545456
+    }
+  },
+  "overhead_10km_edge_case": {
+    "7MHz": {
+      "r_f1_m": 651.0,
+      "rho_800m2": 0.0018876506893312178,
+      "max_delta_snr_db": 0.016380470119249438
+    },
+    "10MHz": {
+      "r_f1_m": 542.4,
+      "rho_800m2": 0.002719052658756345,
+      "max_delta_snr_db": 0.023585340933359268
+    },
+    "14MHz": {
+      "r_f1_m": 460.0,
+      "rho_800m2": 0.0037802359924611582,
+      "max_delta_snr_db": 0.032772807117703195
+    }
+  }
+}
